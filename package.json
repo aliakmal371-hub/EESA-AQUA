@@ -1,0 +1,22 @@
+{
+  "name": "eesa-aqua",
+  "version": "1.0.0",
+  "description": "EESA AQUA Management System",
+  "author": "EESA AQUA",
+  "main": "main.js",
+  "dependencies": {
+    "@capacitor/android": "6.1.2",
+    "@capacitor/core": "6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.1.2",
+    "electron": "31.3.1",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.eesa.aqua",
+    "productName": "EESA AQUA",
+    "files": ["main.js", "www/**"],
+    "win": { "target": "portable" }
+  }
+}

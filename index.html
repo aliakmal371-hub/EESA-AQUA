@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>عیسیٰ اکوا مینجمنٹ سسٹم</title>
+<meta name="claude:search" content="EESA AQUA ایک اردو واٹر بوتل بزنس مینجمنٹ ایپ ہے۔ اس میں گاہک، آرڈر، ادائیگیاں، بوتلوں کا حساب اور منافع کی رپورٹ ہے۔ بول کر آرڈر درج کرنے کا وائس اسسٹنٹ بھی ہے۔ نیلے رنگ کا موبائل اور کمپیوٹر دونوں پر چلنے والا ڈیش بورڈ۔">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef6fc;--card:#fff;--ink:#0b2a4a;--mut:#5b7189;--pri:#0a6fd1;--pri2:#16b8f0;--grn:#2e9e4f;--org:#f08a24;--pur:#7a4fd1;--line:#d5e4f1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#071a2e;--card:#0e2a47;--ink:#e6f1fb;--mut:#8fa9c4;--line:#1d4068}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#071a2e;--card:#0e2a47;--ink:#e6f1fb;--mut:#8fa9c4;--line:#1d4068}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",Tahoma,sans-serif;line-height:1.9;font-size:16px}
+header{background:linear-gradient(135deg,#06356b,#0a6fd1 60%,#16b8f0);color:#fff;padding:12px 16px}
+header h1{margin:0;font-size:22px;font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;line-height:2}
+header small{opacity:.9;font-family:Arial,sans-serif;letter-spacing:.5px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav button{flex:none;border:0;background:transparent;color:var(--ink);padding:6px 14px;border-radius:20px;font:inherit;cursor:pointer}
+nav button.on{background:var(--pri);color:#fff}
+main{max-width:980px;margin:0 auto;padding:12px}
+.vc{background:linear-gradient(135deg,#06356b,#0a6fd1);color:#fff;border-radius:16px;padding:14px;margin-bottom:12px}
+.mic{width:76px;height:76px;border-radius:50%;border:0;background:#fff;color:var(--pri);font-size:34px;cursor:pointer;display:block;margin:6px auto;box-shadow:0 0 0 6px rgba(255,255,255,.25)}
+.mic.rec{background:#e5484d;color:#fff;animation:p 1s infinite}@keyframes p{50%{box-shadow:0 0 0 14px rgba(255,255,255,.1)}}
+@media (prefers-reduced-motion:reduce){.mic.rec{animation:none}}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-width:0}
+.vc input{flex:1;border:0;color:#0b2a4a;background:#fff}
+.btn{border:0;background:var(--pri);color:#fff;padding:8px 16px;border-radius:10px;font:inherit;cursor:pointer}
+.btn.g{background:var(--grn)}.btn.r{background:#d64545;padding:2px 10px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+.st{border-radius:14px;padding:10px 14px;color:#fff}.st b{display:block;font-size:26px;font-family:Arial,sans-serif;line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+.card h3{margin:0 0 8px;font-size:17px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}
+.sc{overflow-x:auto}
+.bars{display:flex;align-items:flex-end;gap:8px;height:130px;direction:ltr}
+.bars div{flex:1;text-align:center;font-size:11px;font-family:Arial,sans-serif}
+.bars i{display:block;background:linear-gradient(var(--pri2),var(--pri));border-radius:6px 6px 0 0;min-height:2px}
+.toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#0b2a4a;color:#fff;padding:10px 18px;border-radius:12px;display:none;z-index:9;max-width:90%}
+.num{font-family:Arial,sans-serif;direction:ltr;unicode-bidi:embed}.warn{color:#d64545}
+</style>
+</head>
+<body>
+<header><h1>عیسیٰ اکوا — آپ کے اعتماد کا نام</h1><small>EESA AQUA · Pure Water. Pure Trust.</small></header>
+<nav id="nav"></nav>
+<main>
+<section class="vc">
+<div style="text-align:center">🎙️ EESA AI اسسٹنٹ — بول کر حکم دیں</div>
+<button class="mic" id="mic" title="بولیں">🎤</button>
+<div class="row" style="justify-content:center;margin-bottom:8px">
+<select id="lang"><option value="ur-PK">اردو</option><option value="en-US">English</option><option value="en-IN">Roman Urdu</option></select></div>
+<div class="row"><input id="cmd" placeholder="مثلاً: احمد کو چار بوتلیں دے دو"><button class="btn g" id="go">درج کریں</button></div>
+<div id="heard" style="font-size:13px;margin-top:6px;opacity:.9"></div>
+</section>
+<div id="view"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+var T=[["dash","ڈیش بورڈ"],["ord","آرڈر"],["cus","گاہک"],["pay","ادائیگیاں"],["bot","بوتلوں کا حساب"],["rep","رپورٹس"],["set","سیٹنگز"]];
+var S={c:[],o:[],p:[],s:{price:200,cost:130}},tab="dash",mem=null;
+try{var raw=localStorage.getItem("eesa");if(raw)S=JSON.parse(raw)}catch(e){}
+function save(){try{localStorage.setItem("eesa",JSON.stringify(S))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(m){var t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(t.h);t.h=setTimeout(function(){t.style.display="none"},3500)}
+function day(t){return new Date(t).toDateString()}
+function rs(n){return "Rs. "+Math.round(n).toLocaleString("en-US")}
+function cname(id){var c=S.c.filter(function(x){return x.id==id})[0];return c?c.n:"—"}
+function due(id){var a=0;S.o.forEach(function(o){if(o.c==id)a+=o.a});S.p.forEach(function(p){if(p.c==id)a-=p.a});return a}
+function btl(id){var a=0;S.o.forEach(function(o){if(o.c==id)a+=o.q-o.r});return a}
+function addCust(n,ph){var c={id:Date.now()+Math.random(),n:n,ph:ph||""};S.c.push(c);save();return c}
+function addOrder(cid,q,r){S.o.push({id:Date.now(),c:cid,q:q,r:r||0,a:q*S.s.price,t:Date.now()});save()}
+/* voice parsing */
+var W={"ایک":1,"دو":2,"تین":3,"چار":4,"پانچ":5,"چھ":6,"سات":7,"آٹھ":8,"نو":9,"دس":10,"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,"ten":10,"aik":1,"ek":1,"do":2,"teen":3,"char":4,"chaar":4,"panch":5,"paanch":5,"chhe":6,"che":6,"saat":7,"aath":8,"nau":9,"das":10};
+function parseCmd(t){
+ t=t.replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)}).replace(/[٠-٩]/g,function(d){return "٠١٢٣٤٥٦٧٨٩".indexOf(d)});
+ var q=0,m=t.match(/\d+/);
+ if(m)q=+m[0];else{t.toLowerCase().split(/\s+/).forEach(function(w){if(!q&&W[w])q=W[w]})}
+ if(!q)return toast("تعداد سمجھ نہیں آئی۔ مثلاً: احمد کو 4 بوتلیں دے دو");
+ var low=t.toLowerCase(),c=null;
+ S.c.forEach(function(x){if(!c&&low.indexOf(x.n.toLowerCase())>-1)c=x});
+ if(!c){var n=(t.match(/(?:for|کے لیے|کے لئے)\s+(\S+)/i)||t.match(/(\S+)\s+(?:کو|ko)\s/i)||[])[1];
+  if(!n)return toast("گاہک کا نام سمجھ نہیں آیا");c=addCust(n);toast("نیا گاہک بنایا: "+n)}
+ addOrder(c.id,q,0);toast("آرڈر درج ہو گیا: "+c.n+" — "+q+" بوتلیں");render()}
+var rec=null;
+$("mic").onclick=function(){
+ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR)return toast("اس براؤزر میں آواز نہیں چلتی۔ Chrome استعمال کریں یا نیچے لکھ دیں");
+ if(rec){rec.stop();return}
+ rec=new SR();rec.lang=$("lang").value;rec.onstart=function(){$("mic").classList.add("rec");$("heard").textContent="آواز سنی جا رہی ہے… براہ کرم بولیں"};
+ rec.onresult=function(e){var t=e.results[0][0].transcript;$("cmd").value=t;$("heard").textContent="سنا گیا: "+t;parseCmd(t)};
+ rec.onerror=function(){toast("مائیک کی اجازت نہیں ملی۔ نیچے لکھ کر درج کریں")};
+ rec.onend=function(){$("mic").classList.remove("rec");rec=null};
+ try{rec.start()}catch(x){rec=null}};
+$("go").onclick=function(){if($("cmd").value.trim())parseCmd($("cmd").value)};
+/* views */
+function nav(){$("nav").innerHTML=T.map(function(t){return '<button class="'+(t[0]==tab?"on":"")+'" data-t="'+t[0]+'">'+t[1]+'</button>'}).join("");
+ [].forEach.call($("nav").children,function(b){b.onclick=function(){tab=b.dataset.t;render()}})}
+function opts(){return S.c.map(function(c){return '<option value="'+c.id+'">'+esc(c.n)+'</option>'}).join("")}
+function tbl(h,rows){return '<div class="sc"><table><tr>'+h.map(function(x){return "<th>"+x+"</th>"}).join("")+"</tr>"+(rows.join("")||'<tr><td colspan="'+h.length+'">ابھی کوئی اندراج نہیں</td></tr>')+"</table></div>"}
+function stats(){var d=new Date().toDateString(),o=S.o.filter(function(x){return day(x.t)==d}),b=0,a=0,p=0;
+ o.forEach(function(x){b+=x.q;a+=x.a});S.p.forEach(function(x){if(day(x.t)==d)p+=x.a});return{b:b,n:o.length,p:p,pr:b*(S.s.price-S.s.cost)}}
+function render(){nav();var v=$("view"),h="";
+ if(tab=="dash"){var s=stats();
+  h='<div class="stats"><div class="st" style="background:#0a6fd1">کل گاہک<b>'+S.c.length+'</b></div><div class="st" style="background:#2e9e4f">آج کی بوتلیں<b>'+s.b+'</b></div><div class="st" style="background:#7a4fd1">آج کی وصولی<b class="num">'+rs(s.p)+'</b></div><div class="st" style="background:#f08a24">آج کا منافع<b class="num">'+rs(s.pr)+'</b></div></div>';
+  var bars="",mx=1,ds=[];for(var i=6;i>=0;i--){var dt=new Date(Date.now()-i*864e5),q=0;S.o.forEach(function(o){if(day(o.t)==dt.toDateString())q+=o.q});ds.push([dt.getDate(),q]);mx=Math.max(mx,q)}
+  ds.forEach(function(x){bars+='<div>'+x[1]+'<i style="height:'+Math.round(x[1]/mx*100)+'px"></i>'+x[0]+'</div>'});
+  h+='<div class="card"><h3>فروخت کا گراف (آخری 7 دن، بوتلیں)</h3><div class="bars">'+bars+'</div></div>';
+  h+='<div class="card"><h3>تازہ سرگرمی</h3>'+tbl(["گاہک","بوتلیں","رقم"],S.o.slice(-5).reverse().map(function(o){return "<tr><td>"+esc(cname(o.c))+'</td><td class="num">'+o.q+'</td><td class="num">'+rs(o.a)+"</td></tr>"}))+'</div>'}
+ if(tab=="ord"){h='<div class="card"><h3>نیا آرڈر</h3><div class="row"><select id="oc">'+opts()+'</select><input id="oq" type="number" min="1" placeholder="بوتلیں" style="width:90px"><input id="or" type="number" min="0" placeholder="خالی واپس" style="width:110px"><button class="btn" id="oa">محفوظ کریں</button></div></div><div class="card"><h3>تمام آرڈرز</h3>'+tbl(["تاریخ","گاہک","بوتلیں","واپس","رقم",""],S.o.slice().reverse().map(function(o){return "<tr><td class=num>"+new Date(o.t).toLocaleDateString("en-GB")+"</td><td>"+esc(cname(o.c))+'</td><td class="num">'+o.q+'</td><td class="num">'+o.r+'</td><td class="num">'+rs(o.a)+'</td><td><button class="btn r" data-d="'+o.id+'">×</button></td></tr>'}))+'</div>'}
+ if(tab=="cus"){h='<div class="card"><h3>نیا گاہک رجسٹر کریں</h3><div class="row"><input id="cn" placeholder="نام"><input id="cp" placeholder="فون نمبر" inputmode="tel"><button class="btn" id="ca">رجسٹر کریں</button></div></div><div class="card"><h3>گاہکوں کی فہرست</h3>'+tbl(["نام","فون","بقایا","بوتلیں پاس"],S.c.map(function(c){var d=due(c.id);return "<tr><td>"+esc(c.n)+'</td><td class="num">'+esc(c.ph)+'</td><td class="num '+(d>0?"warn":"")+'">'+rs(d)+'</td><td class="num">'+btl(c.id)+"</td></tr>"}))+'</div>'}
+ if(tab=="pay"){h='<div class="card"><h3>ادائیگی درج کریں</h3><div class="row"><select id="pc">'+opts()+'</select><input id="pa" type="number" min="1" placeholder="رقم"><button class="btn g" id="pb">درج کریں</button></div></div><div class="card"><h3>وصولیاں</h3>'+tbl(["تاریخ","گاہک","رقم"],S.p.slice().reverse().map(function(p){return "<tr><td class=num>"+new Date(p.t).toLocaleDateString("en-GB")+"</td><td>"+esc(cname(p.c))+'</td><td class="num">'+rs(p.a)+"</td></tr>"}))+'</div>'}
+ if(tab=="bot"){var tq=0,tr=0;S.o.forEach(function(o){tq+=o.q;tr+=o.r});h='<div class="card"><h3>بوتلوں کا حساب</h3><p>کل دی گئی: <b class=num>'+tq+'</b> — واپس آئی: <b class=num>'+tr+'</b> — گاہکوں کے پاس: <b class=num>'+(tq-tr)+'</b></p>'+tbl(["گاہک","دی گئی","واپس","پاس"],S.c.map(function(c){var q=0,r=0;S.o.forEach(function(o){if(o.c==c.id){q+=o.q;r+=o.r}});return "<tr><td>"+esc(c.n)+'</td><td class="num">'+q+'</td><td class="num">'+r+'</td><td class="num">'+(q-r)+"</td></tr>"}))+'</div>'}
+ if(tab=="rep"){var m=new Date().getMonth(),q=0,pa=0;S.o.forEach(function(o){if(new Date(o.t).getMonth()==m)q+=o.q});S.p.forEach(function(p){if(new Date(p.t).getMonth()==m)pa+=p.a});var tot=0;S.c.forEach(function(c){tot+=Math.max(0,due(c.id))});
+  h='<div class="card"><h3>اس ماہ کی رپورٹ</h3>'+tbl(["تفصیل","قدر"],[["فروخت شدہ بوتلیں",q],["کل فروخت",rs(q*S.s.price)],["وصولی",rs(pa)],["منافع",rs(q*(S.s.price-S.s.cost))],["کل بقایا جات",rs(tot)]].map(function(r){return "<tr><td>"+r[0]+'</td><td class="num">'+r[1]+"</td></tr>"}))+'</div><button class="btn" id="ex">CSV ڈاؤن لوڈ</button>'}
+ if(tab=="set"){h='<div class="card"><h3>سیٹنگز</h3><div class="row"><label>فی بوتل قیمت <input id="sp" type="number" value="'+S.s.price+'" style="width:100px"></label><label>فی بوتل لاگت <input id="sc" type="number" value="'+S.s.cost+'" style="width:100px"></label><button class="btn" id="ss">محفوظ کریں</button></div><p style="color:var(--mut);font-size:13px">ڈیٹا اسی ڈیوائس کے براؤزر میں محفوظ ہوتا ہے۔</p></div>'}
+ v.innerHTML=h;bind()}
+function bind(){var g=$;
+ if(g("oa"))g("oa").onclick=function(){var q=+g("oq").value;if(!g("oc").value||q<1)return toast("گاہک اور تعداد درج کریں");addOrder(+g("oc").value,q,+g("or").value);toast("آرڈر درج ہو گیا");render()};
+ [].forEach.call(document.querySelectorAll("[data-d]"),function(b){b.onclick=function(){S.o=S.o.filter(function(o){return o.id!=b.dataset.d});save();render()}});
+ if(g("ca"))g("ca").onclick=function(){var n=g("cn").value.trim();if(!n)return toast("نام لکھیں");addCust(n,g("cp").value);toast("گاہک رجسٹر ہو گیا");render()};
+ if(g("pb"))g("pb").onclick=function(){var a=+g("pa").value;if(!g("pc").value||a<1)return toast("گاہک اور رقم درج کریں");S.p.push({c:+g("pc").value,a:a,t:Date.now()});save();toast("ادائیگی درج ہو گئی");render()};
+ if(g("ss"))g("ss").onclick=function(){S.s.price=+g("sp").value||200;S.s.cost=+g("sc").value||0;save();toast("سیٹنگز محفوظ ہو گئیں")};
+ if(g("ex"))g("ex").onclick=function(){var c="date,customer,bottles,returned,amount\n"+S.o.map(function(o){return [new Date(o.t).toISOString().slice(0,10),'"'+cname(o.c)+'"',o.q,o.r,o.a].join(",")}).join("\n");toast("CSV نیچے کاپی کے لیے تیار:\n"+c.split("\n").length+" سطریں");try{navigator.clipboard.writeText(c)}catch(e){}}}
+render();
+</script>
+</body>
+</html>
